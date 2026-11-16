@@ -1,5 +1,5 @@
 ---
-title: "Data & AI Engineer"
+title: "AI Engineer & Sales Engineer"
 ---
 
 <div class="portfolio-shell">
@@ -18,7 +18,7 @@ title: "Data & AI Engineer"
 
   <div class="portfolio-closing">
     <p>
-      I am most energized by work that turns messy operational data into dependable products: pipelines that hold up in production, analytics that make decisions clearer, and AI systems grounded in real workflows. Across data, automation, research, and product engineering, I build tools that people can use, trust, and grow with.
+      I am most energized by work that sits between customer problems and product delivery: discovering operational needs, demonstrating credible solutions, and building the data, backend, and AI systems behind them. This portfolio brings together platforms I have sold, developed, or helped bring to market across field operations, automation, analytics, and applied AI.
     </p>
   </div>
 </div>

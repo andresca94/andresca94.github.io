@@ -1,24 +1,24 @@
 title: "Andrés Carvajal"
 logo: "/images/andres-profile-professional-2026.jpg"
-description: "Data & AI Engineer building production data pipelines, analytics platforms, backend services, and AI systems."
+description: "AI Engineer and Sales Engineer bridging B2B SaaS discovery, product demonstrations, stakeholder communication, and production AI development."
 url: "https://andresca94.github.io"
 
 profile: >
-  <p class="profile-role">Data &amp; AI Engineer</p>
+  <p class="profile-role">AI Engineer &amp; Sales Engineer</p>
   <p class="sidebar-links">
-  <a href="pdf/Andres-Carvajal-Resume-2026.pdf">Resume</a> |
+  <a href="/pdf/Andres-Carvajal-Resume-Nov-2026.pdf" download="Andres-Carvajal-Resume-Nov-2026.pdf">Resume</a> |
   <a href="https://www.linkedin.com/in/andresca94/">LinkedIn</a> |
   <a href="https://github.com/andresca94">GitHub</a> |
   <a href="https://andresca94.github.io/academicpages/">Creative Blog</a>
   </p>
   <p class="sidebar-copy">
-  I build production systems where <strong>data engineering</strong>, <strong>analytics</strong>, and <strong>AI</strong> meet. My work spans Python and SQL pipelines, FastAPI services, PostgreSQL and BigQuery, operational dashboards, LLM/RAG workflows, computer vision, and cloud platforms on AWS and GCP.
+  I bridge <strong>technical sales</strong> and <strong>software development</strong>, translating operational pain points into credible product stories and production-ready platforms. My work spans B2B SaaS discovery and demonstrations, stakeholder communication, Python and FastAPI backends, LLM/RAG and agentic workflows, data pipelines, analytics, and cloud deployment. Here you will find platforms I have <strong>sold, developed, or helped bring to market</strong>.
   </p>
   <div class="profile-keywords" aria-label="Core strengths">
-  <span class="profile-keyword">Python + SQL</span>
-  <span class="profile-keyword">Data pipelines</span>
-  <span class="profile-keyword">Analytics</span>
-  <span class="profile-keyword">AI systems</span>
+  <span class="profile-keyword">Technical discovery</span>
+  <span class="profile-keyword">Product demos</span>
+  <span class="profile-keyword">AI development</span>
+  <span class="profile-keyword">Cloud delivery</span>
   </div>
 
 theme: jekyll-theme-minimal
