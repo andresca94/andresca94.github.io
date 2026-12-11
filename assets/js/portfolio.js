@@ -1637,13 +1637,35 @@ document.addEventListener("DOMContentLoaded", () => {
     activeLightboxSource = null;
   });
 
+  // Counts come directly from published project metadata, not proficiency scores.
+  if (statCharts.length === 3) {
+    const palette = ["#71e1cf", "#6baaff", "#b89bff", "#ffcb78"];
+    let offset = 0;
+    const segments = categories.map((category, i) => {
+      const value = projects.filter(p => p.category === category.id).length;
+      const start = offset;
+      offset += value / projects.length * 100;
+      return `${palette[i]} ${start}% ${offset}%`;
+    });
+    statCharts[0].innerHTML = `<figcaption class="insight-heading">PROJECT MIX <span>01 / 03</span></figcaption>
+      <div class="insight-ring" style="--ring:conic-gradient(${segments.join(",")})" aria-hidden="true"><div><strong>${projects.length}</strong><span>PROJECTS</span></div></div>
+      <ul class="insight-legend">${categories.map((c,i)=>`<li><i style="background:${palette[i]}"></i><span>${escapeHtml(c.label)}</span><b>${projects.filter(p=>p.category===c.id).length}</b></li>`).join("")}</ul>
+      <p class="insight-note">${projects.length} published projects · four practice areas</p>`;
+    const capabilities = ["analytics", "vision", "language", "automation", "model-validation", "ai-security"].map(id=>({label:filterGroups[1].labels[id],value:projects.filter(p=>(p.focuses||[]).includes(id)).length})).sort((a,b)=>b.value-a.value);
+    const max = Math.max(...capabilities.map(c=>c.value),1);
+    statCharts[1].innerHTML = `<figcaption class="insight-heading">CAPABILITIES <span>02 / 03</span></figcaption><p class="insight-lead">Engineering in practice</p><div class="insight-bars">${capabilities.map((c,i)=>`<div><div class="insight-bar-label"><span>${escapeHtml(c.label)}</span><b>${c.value}</b></div><div class="insight-track"><span style="width:${c.value/max*100}%;background:${palette[i%4]}"></span></div></div>`).join("")}</div><p class="insight-note">Projects tagged with each capability. A project can appear in several groups.</p>`;
+    const years = [...new Set(projects.map(p=>p.year))].sort();
+    const yearMax = Math.max(...years.map(y=>projects.filter(p=>p.year===y).length));
+    statCharts[2].innerHTML = `<figcaption class="insight-heading">PROJECT TIMELINE <span>03 / 03</span></figcaption><p class="insight-lead">From research to AI assurance</p><div class="insight-years">${years.map(y=>{const n=projects.filter(p=>p.year===y).length;return `<div><b>${n}</b><div class="insight-year-track"><span style="height:${n/yearMax*100}%"></span></div><small>${y}</small></div>`;}).join("")}</div><p class="insight-note">Published projects by project year · ${years[0]}–${years[years.length-1]}</p>`;
+  }
+
   if (statsToggle && statsPanel) {
     statsToggle.addEventListener("click", () => {
       const expanded = statsToggle.getAttribute("aria-expanded") === "true";
       const nextExpanded = !expanded;
 
       statsToggle.setAttribute("aria-expanded", String(nextExpanded));
-      statsToggle.textContent = nextExpanded ? "Hide focus areas" : "Focus areas";
+      statsToggle.textContent = nextExpanded ? "Hide insights" : "Portfolio insights";
       statsPanel.hidden = !nextExpanded;
     });
   }

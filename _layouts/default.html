@@ -31,21 +31,19 @@
             aria-expanded="false"
             aria-controls="profile-stats-panel"
           >
-            Focus areas
+            Portfolio insights
           </button>
         </div>
         <div class="profile-stats" id="profile-stats-panel" data-profile-stats-panel hidden>
-          <div class="profile-stats__viewport">
-            <figure class="profile-chart is-active" data-profile-chart="0"><figcaption class="profile-chart__caption"><strong>AI security & assurance</strong><span>Threat modeling, prompt injection, controlled tool use and traceable security evidence.</span></figcaption><ul class="focus-list"><li>Agent permissions</li><li>Adversarial evaluation</li><li>AI-BOM & SBOM</li></ul></figure>
-
-            <figure class="profile-chart" data-profile-chart="1" hidden><figcaption class="profile-chart__caption"><strong>Model validation & safety</strong><span>Failure-mode analysis, precision and recall, content safety and human review.</span></figcaption><ul class="focus-list"><li>PII detection</li><li>Biometric verification</li><li>Generative media safety</li></ul></figure>
-
-            <figure class="profile-chart" data-profile-chart="2" hidden><figcaption class="profile-chart__caption"><strong>Product & delivery</strong><span>Full-stack engineering that connects risk-based requirements to operational workflows.</span></figcaption><ul class="focus-list"><li>Python & FastAPI</li><li>Cloud & MLOps</li><li>Responsible AI</li></ul></figure>
+          <div class="profile-stats__viewport" aria-live="polite">
+            <figure class="profile-chart is-active" data-profile-chart="0"></figure>
+            <figure class="profile-chart" data-profile-chart="1" hidden></figure>
+            <figure class="profile-chart" data-profile-chart="2" hidden></figure>
           </div>
-          <div class="profile-stats-nav" aria-label="Focus area views">
-            <button class="profile-stats-dot is-active" type="button" data-profile-chart-dot="0" aria-label="Show AI security and assurance" aria-pressed="true"></button>
-            <button class="profile-stats-dot" type="button" data-profile-chart-dot="1" aria-label="Show model validation and safety" aria-pressed="false"></button>
-            <button class="profile-stats-dot" type="button" data-profile-chart-dot="2" aria-label="Show product and delivery" aria-pressed="false"></button>
+          <div class="profile-stats-nav" aria-label="Portfolio statistics">
+            <button class="profile-stats-dot is-active" type="button" data-profile-chart-dot="0" aria-label="Show project mix" aria-pressed="true">Mix</button>
+            <button class="profile-stats-dot" type="button" data-profile-chart-dot="1" aria-label="Show capabilities" aria-pressed="false">Skills</button>
+            <button class="profile-stats-dot" type="button" data-profile-chart-dot="2" aria-label="Show project timeline" aria-pressed="false">Years</button>
           </div>
         </div>
 
