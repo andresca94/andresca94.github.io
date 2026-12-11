@@ -522,8 +522,7 @@ const projects = [
       ]
     },
     links: [
-      { label: "Product video", url: "/assets/media/notar-ia.mp4", icon: "external" },
-      { label: "Case study", url: "/pdf/notar-ia-case-study.pdf", icon: "paper" }
+      { label: "Product video", url: "/assets/media/notar-ia.mp4", icon: "external" }
     ]
   },
   {
@@ -659,27 +658,6 @@ const projects = [
       caption: "Prompt-to-product automation",
       description: "The walkthrough follows artwork generation, cleanup, campaign assets, and connected print-on-demand fulfillment.",
       aspect: "16 / 9"
-    },
-    links: []
-  },
-  {
-    category: "product-builds",
-    year: 2026,
-    title: "ED Triage Support Assistant",
-    label: "Clinical decision-support prototype",
-    summary:
-      "React plus FastAPI triage console for overloaded emergency departments that ranks synthetic patients into explainable priority bands, simulates incoming vitals and notes, and layers optional AI assistance on top of deterministic safety logic.",
-    industries: ["healthcare"],
-    focuses: ["language", "analytics"],
-    tags: ["React", "FastAPI", "Postgres", "Simulation", "OpenAI"],
-    media: {
-      type: "image",
-      src: "/images/project-media/generated/ed-triage-clean.png",
-      alt: "Preview of the ED Triage Support Assistant dashboard",
-      caption: "Explainable triage console",
-      description: "Synthetic vitals and notes are ranked into transparent priority bands with deterministic safety logic.",
-      background: "#edf4f5",
-      classes: ["flush"]
     },
     links: []
   },
@@ -856,49 +834,6 @@ const projects = [
         icon: "github"
       }
     ]
-  },
-  {
-    category: "data-research",
-    year: 2021,
-    title: "Cartographic Analysis of Limnigraph Stations",
-    label: "GIS analysis for Colombia",
-    summary:
-      "Cartographic workflow using IDEAM station data and IGAC base maps to normalize station counts by area, visualize distribution by department, and produce interpretable geographic summaries for hydrologic infrastructure.",
-    industries: ["geospatial", "research"],
-    focuses: ["geospatial", "analytics"],
-    tags: ["GIS", "Cartography", "Spatial joins", "Colombia", "ArcMap"],
-    media: {
-      type: "image",
-      src: "/images/project-media/generated/limnigraph-01.png",
-      alt: "Cartographic analysis of limnigraph stations in Colombia",
-      caption: "Normalized station coverage",
-      description: "Department-level station counts are adjusted by area to reveal hydrologic coverage patterns.",
-      background: "#f7f2e8",
-      classes: ["flush"]
-    },
-    links: []
-  },
-  {
-    category: "data-research",
-    year: 2021,
-    title: "School Location Spatial Analysis",
-    label: "Suitability modeling in Stowe, Vermont",
-    summary:
-      "Spatial suitability analysis that combined land use, elevation, slope, recreation distance, and school proximity to identify the best location for a new school under weighted planning criteria.",
-    industries: ["geospatial"],
-    focuses: ["geospatial", "analytics"],
-    tags: ["Spatial analysis", "Suitability model", "ArcMap", "Planning", "Raster analysis"],
-    media: {
-      type: "image",
-      src: "/images/project-media/school-location-spatial-analysis.jpg",
-      alt: "School location spatial analysis map",
-      caption: "Weighted suitability result",
-      description: "Land use, terrain, recreation distance, and school proximity combine into one planning surface.",
-      aspect: "4 / 3",
-      background: "#f4f2ec",
-      classes: ["flush"]
-    },
-    links: []
   },
   {
     category: "data-research",
