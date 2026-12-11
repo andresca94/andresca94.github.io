@@ -1,21 +1,17 @@
 ---
-layout: case
-title: AI Security Assurance
-description: Agent security, adversarial evaluation, model validation and traceable investigation evidence.
+layout: null
 permalink: /ai-security/
 ---
-<div class="case-intro">
-<a class="case-back" href="/">← Back to portfolio</a>
-<p class="section-kicker" style="margin-top:28px!important">SECURITY ENGINEERING / SELECTED PROJECT</p>
-<h2>AI Security Assurance</h2>
-<p>Connect an AI system’s architecture to the controls, evaluations and evidence needed to investigate its behavior. This project brings agent security, model validation and security posture into a reviewable workflow.</p>
-<div class="intro-domains"><span>Threat modeling</span><span>Model validation</span><span>Agent controls</span><span>Evidence &amp; reporting</span></div>
-</div>
-<div class="case-sections">
-<div class="case-section"><p class="section-kicker">01 / UNDERSTAND THE SYSTEM</p><h3>Start with identity, boundaries and delegated authority.</h3><p>The selected agent view connects the API gateway, runtime checks, retrieval and tools. It provides the system context for investigating prompt injection, excessive permissions and unauthorized actions. Declared relationships guide which request evidence to inspect.</p><figure><a href="/images/project-media/ai-assurance-1.webp"><img src="/images/project-media/ai-assurance-1.webp" alt="Selected agent connected to identity, retrieval, runtime checks and MCP tools" loading="eager"></a><figcaption>Agent relationships and the trust boundaries surrounding retrieval and tool use. Select an image to open it at full resolution.</figcaption></figure></div>
-<div class="case-section"><p class="section-kicker">02 / MEASURE FAILURE MODES</p><h3>Inspect missed entities and incorrectly classified requests.</h3><p>Model validation separates precision, recall and individual case results. The PII view links aggregate performance to the expected entity span and recorded prediction. Injection classification makes both missed attacks and false alarms visible, supporting targeted regression tests.</p><figure><a href="/images/project-media/ai-assurance-2.webp"><img src="/images/project-media/ai-assurance-2.webp" alt="PII precision, recall and PERSON entity error counts" loading="lazy"></a><figcaption>Entity-level evaluation: use the recorded dataset, labels and matching rule to interpret the result.</figcaption></figure><figure><a href="/images/project-media/ai-assurance-3.webp"><img src="/images/project-media/ai-assurance-3.webp" alt="Injection classification matrix with correct classifications, missed attacks and false alarms" loading="lazy"></a><figcaption>Review the error cases before tuning the detector; then repeat the same evaluation.</figcaption></figure></div>
-<div class="case-section"><p class="section-kicker">03 / INVESTIGATE POSTURE</p><h3>AISPM · AI configuration and privileges</h3><p>Review configuration, tool permissions and other AI security findings. Follow the affected rule and asset into the source assessment.</p><figure><a href="/images/project-media/ai-assurance-5.webp"><img src="/images/project-media/ai-assurance-5.webp" alt="AISPM configuration findings by severity" loading="lazy"></a></figure><h3>DSPM · Data exposure and access</h3><p>Review sensitive data, document access and tenant grants as a separate scope. A redacted message does not resolve an excessive grant; the affected resource and its permissions still require inspection.</p><figure><a href="/images/project-media/ai-assurance-6.webp"><img src="/images/project-media/ai-assurance-6.webp" alt="DSPM data and access findings by severity" loading="lazy"></a></figure></div>
-<div class="case-section"><p class="section-kicker">04 / VERIFY THE RECORDED ACTION</p><h3>Follow a request into its policy and tool events.</h3><p>The timeline connects retrieval, inference, policy evaluation and tool execution. Opening a span reveals its component, parent and timing. These records support investigation of an action; before-and-after state and execution receipts establish the business effect.</p><figure><a href="/images/project-media/ai-assurance-4.webp"><img src="/images/project-media/ai-assurance-4.webp" alt="Request execution timeline with retrieval, inference, policy, tool and effect stages" loading="lazy"></a></figure><figure><a href="/images/project-media/ai-assurance-7.webp"><img src="/images/project-media/ai-assurance-7.webp" alt="An individual tool operation selected in the agent trace inspector" loading="lazy"></a><figcaption>Inspect a selected operation rather than relying on the assistant’s response alone.</figcaption></figure></div>
-<div class="case-section"><p class="section-kicker">05 / RETAIN THE INVESTIGATION</p><h3>Keep the sources behind the report.</h3><p>Save supported thread, trace, assessment and incident references to the same investigation collection. Each reference reopens its source with access checked again. Request-level JSON or printable HTML exports can be combined with other retained records to document findings, control decisions, owners and retest results.</p><figure><a href="/images/project-media/ai-assurance-8.webp"><img src="/images/project-media/ai-assurance-8.webp" alt="Saved collection with separate links to an agent trace, assessments, incident and comparisons" loading="lazy"></a><figcaption>One collection organizes the investigation while preserving each source’s scope.</figcaption></figure><p>The workflow draws on NIST AI RMF, OWASP GenAI and MITRE ATLAS. Supporting engineering areas include secure agent design, adversarial evaluation, AI-BOM and SBOM evidence, and repeatable model validation.</p></div>
-</div>
-<div class="portfolio-closing"><p class="section-kicker">CLOSE THE LOOP</p><p>Correct the control, repeat the attack and a legitimate task, and retain the resulting evidence.</p><a class="contact-link" href="/">← Explore the rest of my work</a></div>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Security Assurance — Final Reading Edition</title>
+<meta http-equiv="refresh" content="0;url=/pdf/AI-Security-Assurance-Final-Reading-Edition.pdf">
+<link rel="canonical" href="https://andresca94.github.io/pdf/AI-Security-Assurance-Final-Reading-Edition.pdf">
+<script>window.location.replace("/pdf/AI-Security-Assurance-Final-Reading-Edition.pdf");</script>
+<style>body{background:#0a131e;color:#e5eff8;font:18px system-ui;padding:48px;line-height:1.6}a{color:#71e1cf}</style>
+</head>
+<body><h1>AI Security Assurance</h1><p><a href="/pdf/AI-Security-Assurance-Final-Reading-Edition.pdf">Open the final reading edition (PDF · 8 pages)</a></p></body>
+</html>

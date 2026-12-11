@@ -179,7 +179,7 @@ const projects = [
   "links": [
     {
       "label": "Explore project",
-      "url": "/ai-security/",
+      "url": "/pdf/AI-Security-Assurance-Final-Reading-Edition.pdf",
       "icon": "paper"
     }
   ]
