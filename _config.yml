@@ -1,24 +1,21 @@
 title: "Andrés Carvajal"
 logo: "/images/andres-profile-professional-2026.jpg"
-description: "AI Engineer and Sales Engineer bridging B2B SaaS discovery, product demonstrations, stakeholder communication, and production AI development."
+description: "AI engineer focused on cybersecurity, AI security, model validation, responsible AI and product engineering."
 url: "https://andresca94.github.io"
-
 profile: >
-  <p class="profile-role">AI Engineer &amp; Sales Engineer</p>
+  <p class="profile-role">AI Engineer · Security &amp; Safety</p>
   <p class="sidebar-links">
-  <a href="/pdf/Andres-Carvajal-Resume-Nov-2026.pdf" download="Andres-Carvajal-Resume-Nov-2026.pdf">Resume</a> |
+  <a href="/pdf/Andres_Carvajal_Resume_Final.pdf" download>Resume</a> |
   <a href="https://www.linkedin.com/in/andresca94/">LinkedIn</a> |
   <a href="https://github.com/andresca94">GitHub</a> |
   <a href="https://andresca94.github.io/academicpages/">Creative Blog</a>
   </p>
-  <p class="sidebar-copy">
-  I bridge <strong>technical sales</strong> and <strong>software development</strong> by turning operational pain points into credible product stories and production-ready platforms. My work spans B2B SaaS discovery and demos, Python/FastAPI, LLM/RAG, data, and cloud. Here you will find platforms I have <strong>sold, developed, or helped bring to market</strong>.
-  </p>
+  <p class="sidebar-copy">I build AI systems with a focus on <strong>security, model validation and responsible deployment</strong>. My work connects LLM agents, computer vision and cloud engineering with product requirements, safety controls and evidence that can be reviewed.</p>
   <div class="profile-keywords" aria-label="Core strengths">
-  <span class="profile-keyword">Technical discovery</span>
-  <span class="profile-keyword">Product demos</span>
-  <span class="profile-keyword">AI development</span>
-  <span class="profile-keyword">Cloud delivery</span>
+  <span class="profile-keyword">AI security</span>
+  <span class="profile-keyword">Model validation</span>
+  <span class="profile-keyword">Safety</span>
+  <span class="profile-keyword">Product engineering</span>
   </div>
-
 theme: jekyll-theme-minimal
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

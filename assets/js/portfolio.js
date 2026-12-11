@@ -1,4 +1,5 @@
 const categories = [
+  { id: "security-safety", label: "Security & Safety", description: "AI security assurance, adversarial evaluation and model validation: inspect the controls, failure modes and retained evidence." },
   {
     id: "data-research",
     label: "Data & Analytics",
@@ -64,6 +65,9 @@ const filterGroups = [
     allLabel: "All capabilities",
     projectKey: "focuses",
     labels: {
+      "ai-security": "AI security",
+      "model-validation": "Model validation",
+      safety: "Safety & governance",
       analytics: "Analytics",
       automation: "Automation",
       "data-engineering": "Data Engineering",
@@ -76,6 +80,7 @@ const filterGroups = [
       vision: "Vision"
     },
     order: [
+      "ai-security", "model-validation", "safety",
       "data-engineering",
       "analytics",
       "automation",
@@ -91,6 +96,94 @@ const filterGroups = [
 ];
 
 const projects = [
+{
+  "category": "security-safety",
+  "year": 2026,
+  "featured": true,
+  "title": "AI Security Assurance",
+  "label": "Agent security · Model validation · Evidence",
+  "summary": "A security engineering project connecting threat modeling, adversarial evaluation and model validation to request-level evidence. Inspect agent permissions, PII and prompt-injection results, separate AISPM and DSPM findings, and retain traces and assessment records for investigation and reporting.",
+  "industries": [
+    "safety",
+    "operations"
+  ],
+  "focuses": [
+    "ai-security",
+    "model-validation",
+    "safety",
+    "retrieval"
+  ],
+  "tags": [
+    "NIST AI RMF",
+    "OWASP GenAI",
+    "MITRE ATLAS",
+    "LangGraph",
+    "MCP",
+    "AI-BOM / SBOM"
+  ],
+  "media": {
+    "type": "gallery",
+    "fit": "contain",
+    "background": "#111b2a",
+    "frames": [
+      {
+        "src": "/images/project-media/ai-assurance-1.webp",
+        "label": "Agent architecture",
+        "description": "Trace verified identity, retrieval, delegated tools and runtime checks around the selected agent.",
+        "alt": "Agent architecture in the AI Security Assurance project"
+      },
+      {
+        "src": "/images/project-media/ai-assurance-2.webp",
+        "label": "PII model validation",
+        "description": "Inspect precision, recall and missed entities against recorded labels.",
+        "alt": "PII model validation in the AI Security Assurance project"
+      },
+      {
+        "src": "/images/project-media/ai-assurance-3.webp",
+        "label": "Injection classification",
+        "description": "Review both missed attacks and benign requests incorrectly flagged.",
+        "alt": "Injection classification in the AI Security Assurance project"
+      },
+      {
+        "src": "/images/project-media/ai-assurance-4.webp",
+        "label": "Request execution timeline",
+        "description": "Follow retrieval, inference, policy, tool execution and the recorded effect.",
+        "alt": "Request execution timeline in the AI Security Assurance project"
+      },
+      {
+        "src": "/images/project-media/ai-assurance-5.webp",
+        "label": "AISPM · Configuration posture",
+        "description": "Review configuration and privilege findings within their own assessment scope.",
+        "alt": "AISPM · Configuration posture in the AI Security Assurance project"
+      },
+      {
+        "src": "/images/project-media/ai-assurance-6.webp",
+        "label": "DSPM · Data and access posture",
+        "description": "Inspect data exposure and tenant access findings separately from AI configuration.",
+        "alt": "DSPM · Data and access posture in the AI Security Assurance project"
+      },
+      {
+        "src": "/images/project-media/ai-assurance-7.webp",
+        "label": "Agent trace inspection",
+        "description": "Open an individual tool operation and inspect timing, component and parent span.",
+        "alt": "Agent trace inspection in the AI Security Assurance project"
+      },
+      {
+        "src": "/images/project-media/ai-assurance-8.webp",
+        "label": "Saved investigation",
+        "description": "Reopen traces, assessments and incidents collected for the same investigation.",
+        "alt": "Saved investigation in the AI Security Assurance project"
+      }
+    ]
+  },
+  "links": [
+    {
+      "label": "Explore project",
+      "url": "/ai-security/",
+      "icon": "paper"
+    }
+  ]
+},
   {
     category: "data-research",
     year: 2026,
@@ -309,14 +402,14 @@ const projects = [
     links: [{ label: "GitHub", url: "https://github.com/andresca94/InteriorDesign-Vue-Fast", icon: "github" }]
   },
   {
-    category: "ai-systems",
+    category: "security-safety",
     year: 2026,
     title: "Age Safety Assessment",
     label: "Safety-focused computer vision",
     summary:
       "Safety-first age moderation proof of concept that combines face detection, aligned crops, a MiVOLO-style age estimator, an auxiliary DINOv2 path, calibration, and a policy engine that only returns safe when adult evidence is strong.",
     industries: ["media", "safety"],
-    focuses: ["vision", "automation"],
+    focuses: ["vision", "model-validation", "safety"],
     tags: ["Python", "FastAPI", "NestJS", "InsightFace", "DINOv2", "Calibration"],
     media: {
       type: "gallery",
@@ -1127,7 +1220,7 @@ function renderLinks(links) {
 
 function renderProject(project, categoryLabel) {
   return `
-    <article class="project-card ${escapeHtml(project.category)}">
+    <article class="project-card ${escapeHtml(project.category)}${project.featured ? " is-featured" : ""}">
       <div class="project-card__hero">
         <div class="project-card__hero-copy">
           <span class="project-card__category">${escapeHtml(categoryLabel)}</span>
@@ -1155,7 +1248,7 @@ function matchesFilter(project, group, value) {
 }
 
 function sortProjects(list) {
-  return [...list].sort((left, right) => right.year - left.year || left.title.localeCompare(right.title));
+  return [...list].sort((left, right) => Number(Boolean(right.featured)) - Number(Boolean(left.featured)) || right.year - left.year || left.title.localeCompare(right.title));
 }
 
 function sortFilterOptions(group, options) {

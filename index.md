@@ -1,8 +1,16 @@
 ---
-title: "AI Engineer & Sales Engineer"
+layout: default
+title: "AI Security, Safety & Product Engineering"
 ---
 
 <div class="portfolio-shell">
+<div class="portfolio-intro">
+  <p class="section-kicker"><span aria-hidden="true">◈</span> CYBERSECURITY / AI ASSURANCE</p>
+  <h2>Build capable AI.<br><span>Make trust verifiable.</span></h2>
+  <p class="intro-copy">AI security, safety and model validation, grounded in hands-on product engineering. Explore the systems, controls and evaluations behind the work.</p>
+  <div class="intro-domains" aria-label="Areas of practice"><span>Secure agents</span><span>Adversarial evaluation</span><span>Responsible AI</span><span>Product delivery</span></div>
+</div>
+
   <div class="portfolio-controls" data-portfolio-controls></div>
   <div class="portfolio-subfilters" data-portfolio-subfilters></div>
 
@@ -16,11 +24,7 @@ title: "AI Engineer & Sales Engineer"
 
   <div class="projects-grid" data-projects-grid></div>
 
-  <div class="portfolio-closing">
-    <p>
-      I am most energized by work that sits between customer problems and product delivery: discovering operational needs, demonstrating credible solutions, and building the data, backend, and AI systems behind them. This portfolio brings together platforms I have sold, developed, or helped bring to market across field operations, automation, analytics, and applied AI.
-    </p>
-  </div>
+  <div class="portfolio-closing"><p class="section-kicker">ENGINEERING WITH ACCOUNTABILITY</p><p>My work connects threat modeling, evaluation and human oversight with the systems people actually use. From agent permissions to biometric verification and generative media, I focus on the behavior we can test and the evidence we can inspect.</p><a class="contact-link" href="https://www.linkedin.com/in/andresca94/">Connect on LinkedIn <span aria-hidden="true">↗</span></a></div>
 </div>
 
 {% if site.github.build_revision %}
