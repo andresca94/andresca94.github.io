@@ -1708,7 +1708,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const nextExpanded = !expanded;
 
       statsToggle.setAttribute("aria-expanded", String(nextExpanded));
-      statsToggle.textContent = nextExpanded ? "Hide statistics" : "Statistics";
+      statsToggle.textContent = nextExpanded ? "Hide focus areas" : "Focus areas";
       statsPanel.hidden = !nextExpanded;
     });
   }
